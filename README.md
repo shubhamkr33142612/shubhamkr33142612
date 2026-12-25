@@ -50,7 +50,6 @@ I build WordPress plugins and WooCommerce products. Currently a Web Developer at
 - [Netflix-clone](https://github.com/shubhamkr33142612/Netflix-clone) — React + TMDB movie browsing SPA ([live demo](https://netflix-by-shubham.web.app)).
 - [React-foodRecipe](https://github.com/shubhamkr33142612/React-foodRecipe) — React recipe search app powered by the Edamam API.
 - [dictionary](https://github.com/shubhamkr33142612/dictionary) — vanilla JS dictionary app using the Free Dictionary API ([live demo](https://shubhamkr33142612.github.io/dictionary/)).
-- [restaurant](https://github.com/shubhamkr33142612/restaurant) — PHP + MySQL restaurant website (learning project).
 
 ---
 
